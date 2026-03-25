@@ -4,7 +4,7 @@
   "description": "Optimism Token List",
   "main": "index.js",
   "dependencies": {
-    "@actions/core": "^1.4.0",
+    "@actions/core": "^1.9.1",
     "@changesets/cli": "^2.16.0",
     "@eth-optimism/contracts": "^0.5.7",
     "add": "^2.0.6",
